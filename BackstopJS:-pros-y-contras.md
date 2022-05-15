@@ -1,4 +1,4 @@
-## Pros:
+## Pros
 - Fue creado en 2014, contando con 8 años de diversas modificaciones y releases. 
 - Cuenta con 156 contribuyentes, quienes se muestran activos, siendo los últimos commits de hace una semana. 
 - Integración con Docker para testear en múltiples entornos. 
