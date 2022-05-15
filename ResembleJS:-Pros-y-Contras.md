@@ -1,12 +1,8 @@
 ## Pros:
-- Herramienta ampliamente usada en la industria.
-- Implementación de pruebas rápida y efectiva sin necesidad de conocer profundamente la aplicación.
-- Variedad de comandos para implementar múltiples acciones en pruebas e2e.
-- Su interfaz permite detectar los selectores dinámicos y estáticos.
-- Toma de screenshots y videos mientras se ejecutan las pruebas.
-
+- Fue creado en 2014, contando con 8 años de diversas modificaciones y releases. 
+- Cuenta con menos dependencias que BackstopJS.
+- Integración con Docker.
 
 ## Contras:
-- Curva de aprendizaje pronunciada por la cantidad de comandos y selectores usados.
-- Detección de selectores dinámicos en algunos elementos, lo que se traduce en búsqueda manual de clases o elementos para incluirlos en el código.
-- Puede ejecutarse al mismo tiempo en un solo navega
+- Cuenta con 46 contribuyentes, pero en los últimos dos meses sin ningún commit, dando a entender que este módulo no está siendo actualmente mantenido. 
+- Librería cuyo objetivo es la comparación de imágenes con HTML5 y JavaScript, sin ofrecer otras prestaciones.
